@@ -13,3 +13,4 @@ ___
 - Ajout d'informations sur Berne 
 - Modification du titre sur Berne
 - Ajout d'un nouvel site touristique sur Berne
+- Ajout d'une nouvelle information sur le sport

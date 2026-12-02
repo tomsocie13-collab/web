@@ -12,3 +12,4 @@ ___
 - Ajout de double lignes
 - Ajout d'informations sur Berne 
 - Modification du titre sur Berne
+- Ajout d'un nouvel site touristique sur Berne

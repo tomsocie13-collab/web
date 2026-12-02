@@ -11,3 +11,4 @@ ___
 ## Travail d'Aaron 
 - Ajout de double lignes
 - Ajout d'informations sur Berne 
+- Modification du titre sur Berne
